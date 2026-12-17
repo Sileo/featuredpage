@@ -60,11 +60,11 @@
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"",
-                     "packageName":"",
-                     "packageAuthor":"",
+                     "package":"com.fpt.mousetrap",
+                     "packageName":"Mousetrap",
+                     "packageAuthor":"Frozen Penguin",
                      "repoName":"Chariz",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/.png"
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.fpt.mousetrap.png"
                   },
                   {
                      "class":"FeaturedPackageView",
