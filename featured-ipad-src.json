@@ -8,6 +8,18 @@
          "itemCornerRadius":10,
          "banners":[
             {
+               "url": "https://featuredpage.getsileo.app/banners/com.christian.voilage.png",
+               "title": "Voilage",
+               "package": "com.christian.voilage",
+               "repoName": "Chariz"
+            },
+            {
+               "url":"https://featuredpage.getsileo.app/banners/com.cemck.photonneo.png",
+               "title":"Photon Neo",
+               "package":"com.cemck.photonneo",
+               "repoName":"Havoc"
+            },
+            {
                "url": "https://featuredpage.getsileo.app/banners/com.antonym.glint.png",
                "title": "Glint",
                "package": "com.antonym.glint",
@@ -23,18 +35,6 @@
                "url": "https://featuredpage.getsileo.app/banners/org.haxi0.lunar.reborn.jpg",
                "title": "Lunar Reborn",
                "package": "org.haxi0.lunar.reborn",
-               "repoName": "Havoc"
-            },
-            {
-               "url":"https://featuredpage.getsileo.app/banners/com.nightwind.boldersreborn.jpg",
-               "title":"Bolders Reborn",
-               "package":"com.nightwind.boldersreborn",
-               "repoName":"Chariz"
-            },
-            {
-               "url": "https://featuredpage.getsileo.app/banners/com.icraze.sleepsaver2.jpg",
-               "title": "SleepSaver 2",
-               "package": "com.icraze.sleepsaver2",
                "repoName": "Havoc"
             },
             {
@@ -60,43 +60,43 @@
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"com.witu.ntfy",
-                     "packageName":"ntfy",
-                     "packageAuthor":"witu",
+                     "package":"com.fpt.mousetrap",
+                     "packageName":"Mousetrap",
+                     "packageAuthor":"Frozen Penguin",
                      "repoName":"Chariz",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.witu.ntfy.png"
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.fpt.mousetrap.png"
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"moe.waru.jikan",
-                     "packageName":"Jikan",
-                     "packageAuthor":"waruhachi",
+                     "package":"com.oakstheawesome.solo",
+                     "packageName":"Solo",
+                     "packageAuthor":"OaksTheAwesome",
                      "repoName":"Havoc",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/moe.waru.jikan.png"
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.oakstheawesome.solo.png"
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"com.ryannair05.cylinder",
-                     "packageName":"Cylinder Reborn",
-                     "packageAuthor":"Ryan Nair",
-                     "repoName":"Chariz",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.ryannair05.cylinder.png"
-                  },
-                  {
-                     "class":"FeaturedPackageView",
-                     "package":"meow.bakera1n.legacyfolder26",
-                     "packageName":"LegacyFolder26",
-                     "packageAuthor":"bakera1n",
-                     "repoName":"Havoc",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/meow.bakera1n.legacyfolder26.png"
-                  },
-                  {
-                     "class":"FeaturedPackageView",
-                     "package":"com.antonym.easyswipe",
-                     "packageName":"EasySwipe",
+                     "package":"com.antonym.drift",
+                     "packageName":"Drift",
                      "packageAuthor":"Antony .M",
                      "repoName":"Chariz",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.antonym.easyswipe.png"
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.antonym.drift.png"
+                  },
+                  {
+                     "class":"FeaturedPackageView",
+                     "package":"com.gilshahar7.raisetoanswer",
+                     "packageName":"RaiseToAnswer",
+                     "packageAuthor":"gilshahar7",
+                     "repoName":"Havoc",
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.gilshahar7.raisetoanswer.png"
+                  },
+                  {
+                     "class":"FeaturedPackageView",
+                     "package":"com.christian.fakeloc",
+                     "packageName":"FakeLocation",
+                     "packageAuthor":"Christian",
+                     "repoName":"Chariz",
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.christian.fakeloc.png"
                   }
                ]
             },
@@ -119,11 +119,11 @@
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"com.fiore.calculatorconverter",
-                     "packageName":"CalculatorConverter",
-                     "packageAuthor":"fiore",
-                     "repoName":"Havoc",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png"
+                     "package":"com.spark.snowboard",
+                     "packageName":"Snowboard",
+                     "packageAuthor":"Spark",
+                     "repoName":"Chariz",
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.spark.snowboard.png"
                   },
                   {
                      "class":"FeaturedPackageView",
