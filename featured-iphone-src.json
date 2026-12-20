@@ -119,11 +119,11 @@
                   },
                   {
                      "class":"FeaturedPackageView",
-                     "package":"com.fiore.calculatorconverter",
-                     "packageName":"CalculatorConverter",
-                     "packageAuthor":"fiore",
-                     "repoName":"Havoc",
-                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.fiore.calculatorconverter.png"
+                     "package":"com.spark.snowboard",
+                     "packageName":"Snowboard",
+                     "packageAuthor":"Spark",
+                     "repoName":"Chariz",
+                     "packageIcon":"https://featuredpage.getsileo.app/icons/com.spark.snowboard.png"
                   },
                   {
                      "class":"FeaturedPackageView",
